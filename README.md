@@ -7,7 +7,8 @@
 
 ## 📋 질문 은행 — [00-질문은행.md](00-질문은행.md)
 
-operator 제공 **87문항**을 카테고리·우선순위별로 인덱싱. 답변 진행 상황은 여기서 추적.
+operator 제공 **87문항**을 카테고리·우선순위별로 인덱싱. **✅ 전 문항 답변 완료 (87/87).**
+이제는 *복습 + mini-Spring 구현 트랙 + 교재 완주*가 남은 작업이다.
 
 | 카테고리 | 문항 | 완료 |
 |---|---|---|
@@ -15,7 +16,7 @@ operator 제공 **87문항**을 카테고리·우선순위별로 인덱싱. 답�
 | B. 디자인 패턴 | 6 | **6 ✅** |
 | C. Node.js | 2 | **2 ✅** |
 | D. JPA | 4 | **4 ✅** |
-| E. Spring | 19 | [커리큘럼 수립](Spring/00-커리큘럼.md) |
+| E. Spring | 19 | **19 ✅** |
 | F. Java | 25 | **25 ✅** |
 | G. 보안·암호 | 8 | **8 ✅** |
 | H. 데이터베이스 | 14 | **14 ✅** |
@@ -151,7 +152,9 @@ operator 제공 **87문항**을 카테고리·우선순위별로 인덱싱. 답�
 | # | 주제 | 상태 |
 |---|---|---|
 | 00 | [심화 커리큘럼 — mini-Spring 재구현 8단계](Spring/00-커리큘럼.md) | ✅ |
-| 01~ | E1~E19 답변 노트 (각 Stage 완료 시 작성) | ⬜ |
+| 01 | [IoC / DI / Bean / Scope / Autowiring / POJO](Spring/01-IoC-DI-Bean.md) `E1~E7·E12·E13·E17·E18` | ✅ |
+| 02 | [Web MVC — DispatcherServlet / Filter·Interceptor / CORS](Spring/02-WebMVC-DispatcherServlet.md) `E8~E11·E14~E16` | ✅ |
+| 03 | AOP·트랜잭션 (Stage 5·7 구현과 함께) | ⬜ |
 
 ### AI / ML (`AI-ML/`)
 
